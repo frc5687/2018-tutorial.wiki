@@ -4,7 +4,7 @@ In this tutorial we will assume that you have a very simple FIRST Power Up
 robot consisting of a drivetrain, arm, and pincer.  We will discuss variations on this theme, and you can certainly follow along on this tutorial with no robot access at all, but to actually test your code you'll need a compatible robot.
 
 Sections:
-1. Programming laptop setup
+1. Programming environment setup
 1. Project setup
 1. Initial framework
 1. Deploying to the robot
